@@ -23,8 +23,6 @@ Atualmente, foco meus estudos no ecossistema Java, com ênfase em Spring Boot, A
 
 <br clear="both">
 
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="250px">
-
 ### 🤖 Linguagens e Tecnologias
 
 <p align="left">
