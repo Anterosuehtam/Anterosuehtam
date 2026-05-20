@@ -6,7 +6,7 @@
 
 Olá! Sou o Matheus Antero, estudante de Ciência da Computação e desenvolvedor Java em constante evolução.
 
-Atualmente, foco meus estudos no ecossistema Java, com ênfase em Spring Boot, APIs REST, bancos de dados SQL e desenvolvimento backend. Busco aprimorar meus conhecimentos diariamente através de projetos, estudos práticos e novas tecnologias.
+Atualmente, foco meus estudos no ecossistema Java, com ênfase em Spring Boot, APIs REST, PostgreSQL, MySQL e desenvolvimento backend. Busco aprimorar meus conhecimentos diariamente através de projetos, estudos práticos e novas tecnologias.
 
 💌 Entre em contato comigo através destes canais:
 
