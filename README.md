@@ -4,9 +4,9 @@
 
 <img src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" alt="ilustração de um computador" min-width="400px" max-width="400px" width="400px" align="right">
 
-Olá! Sou o Matheus Antero, um desenvolvedor de São Paulo apaixonado por tecnologia e em constante aprendizado. Minha jornada na área começou aos 17 anos com um técnico em Desenvolvimento de Sistemas pela ETEC. Hoje, sou formado em Análise e Desenvolvimento de Sistemas pela FECAP e continuo aprofundando minha base teórica cursando minha segunda graduação em Ciência da Computação.
+Olá! Sou o Matheus Antero, estudante de Ciência da Computação e desenvolvedor Java em constante evolução.
 
-Atualmente, meu foco principal de estudo e desenvolvimento está no ecossistema Java, com ênfase na criação de aplicações com Spring Boot e no gerenciamento de bancos de dados relacionais (MySQL / SQL). Gosto de atuar em projetos de ponta a ponta, integrando desde o back-end e APIs até o front-end (como React) e explorando soluções de análise de dados (com Python e Power BI).
+Atualmente, foco meus estudos no ecossistema Java, com ênfase em Spring Boot, APIs REST, bancos de dados SQL e desenvolvimento backend. Busco aprimorar meus conhecimentos diariamente através de projetos, estudos práticos e novas tecnologias.
 
 💌 Entre em contato comigo através destes canais:
 
