@@ -21,13 +21,6 @@ Atualmente, foco meus estudos no ecossistema Java, com ênfase em Spring Boot, A
   <img src="https://img.shields.io/badge/-Instagram-DF0174?style=flat-square&labelColor=DF0174&logo=instagram&logoColor=white" alt="Instagram"/></a>
 </p>
 
-- 🎓 Estudante de Ciência da Computação
-- ☕ Desenvolvedor Java Backend
-- 🚀 Spring Boot • APIs REST • SQL
-- 📚 Aprimorando conhecimentos diariamente
-
-<br clear="both">
-
 
 ### 🤖 Linguagens e Tecnologias
 
