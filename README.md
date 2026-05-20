@@ -26,7 +26,6 @@ Atualmente, foco meus estudos no ecossistema Java, com ênfase em Spring Boot, A
 - 🚀 Spring Boot • APIs REST • SQL
 - 📚 Aprimorando conhecimentos diariamente
 
-<br clear="both">
 
 ### 🤖 Linguagens e Tecnologias
 
