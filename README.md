@@ -43,6 +43,6 @@ Desenvolvo APIs REST em Java com Spring Boot e PostgreSQL. Em Python, desenvolvi
 
 <p align="center">
   <img alt="GitHub Stats" height="190" style="padding-right: 10px;" src="https://github-readme-stats-three-zeta-86.vercel.app/api?username=Anterosuehtam&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br&card_width=395&hide_rank=true&v=6" />
-  <img alt="Tecnologias" height="190" src="https://github-readme-stats-three-zeta-86.vercel.app/api/top-langs/?username=Anterosuehtam&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=8&card_width=395&hide=javascript=jogos-em-javascript,nwl-setup,FindigPet,Tecboard&v=6" />
+  <img alt="Tecnologias" height="190" src="https://github-readme-stats-three-zeta-86.vercel.app/api/top-langs/?username=Anterosuehtam&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=8&card_width=395&exclude_repo=jogos-em-javascript,nwl-setup,FindigPet,Tecboard&v=6" />
 </p>
 
